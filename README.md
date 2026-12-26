@@ -7,8 +7,11 @@ The code will run as python using exec()
 
 # Syntax
 Brakket uses [] prefix tags. Brakket v1.0 currently only has 3 tags and $$ comments
+
 [p]: Run code as native python
+
 $$: A comment
+
 [o]: print text, a variable, etc...
 
 # Important Notes
